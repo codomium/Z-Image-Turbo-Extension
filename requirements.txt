@@ -1,0 +1,7 @@
+# Z-Image Turbo GGUF Extension for Stable Diffusion WebUI Forge
+# Minimum versions required for Z-Image Turbo GGUF support.
+
+diffusers>=0.36.0
+transformers>=4.57.0
+gguf>=0.15.0
+huggingface-hub>=0.30.0
